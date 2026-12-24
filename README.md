@@ -15,12 +15,11 @@ no paid licence.
 
 ## ⬇️ Download
 
-### [Download Dell3100-Audio-Fix-OneClick-v2.1.exe](https://github.com/ola1de/dell-chromebook-3100-audio-fix/releases/download/v2.1/Dell3100-Audio-Fix-OneClick-v2.1.exe)
+### [⬇️ Download Dell3100-Audio-Fix-OneClick-v2.1.exe](https://github.com/ola1de/dell-chromebook-3100-audio-fix/raw/main/release/Dell3100-Audio-Fix-OneClick-v2.1.exe)
 
 - **Size:** 383 KB (391,445 bytes) — one single `.exe`, nothing else to download
 - **SHA-256:** `6ad41a1f1142b5df11895b187beaf6769b7fe00b0d1345e5e3be5e69897fc999`
-- **Release page:** https://github.com/ola1de/dell-chromebook-3100-audio-fix/releases/tag/v2.1
-- **Direct file in this repo:** [`release/Dell3100-Audio-Fix-OneClick-v2.1.exe`](release/Dell3100-Audio-Fix-OneClick-v2.1.exe)
+- **Release notes:** https://github.com/ola1de/dell-chromebook-3100-audio-fix/releases/tag/v2.1
 
 Verify the download in PowerShell (optional):
 
@@ -123,7 +122,8 @@ including Secure Boot still on, `pnputil` errors, and a wrong system clock.
 ├── docs/
 │   └── TROUBLESHOOTING.md     ← blockers, error codes, manual rollback
 ├── src/
-│   └── Fix-Audio.ps1          ← the one-click install / finish / verify / uninstall logic
+│   ├── Fix-Audio.ps1          ← the one-click install / finish / verify / uninstall logic
+│   └── Dell3100-Audio-Fix.nsi ← NSIS installer script that packages the .exe
 ├── payload/                   ← driver payload exactly as bundled in the .exe
 │   ├── cbsof/                 ← SOF DSP driver + firmware/topology
 │   ├── da7219/                ← headset codec driver
