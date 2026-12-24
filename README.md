@@ -1,5 +1,7 @@
 # Dell Chromebook 3100 — One-Click Audio Fix for Windows
 
+
+![Dell Chromebook 3100 Audio Fix](docs/cover.png)
 **Free, one-click fix for no sound on a Dell Chromebook 3100 running Windows 10 / 11.**
 
 After installing Windows on the Dell Chromebook 3100 (board name **Fleex**, Gemini Lake),
